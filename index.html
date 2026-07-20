@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Henry Lee — Backend Engineer &amp; Technical Lead</title>
+  <meta name="description" content="Backend engineer and technical lead building distributed systems for high-concurrency transaction platforms." />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Henry Lee — Backend Engineer &amp; Technical Lead" />
+  <meta property="og:description" content="Backend engineer and technical lead building distributed systems for high-concurrency transaction platforms." />
+  <meta property="og:url" content="https://henrylee94.github.io/portfolio-v2/" />
+  <meta property="og:image" content="https://henrylee94.github.io/portfolio-v2/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Henry Lee — Backend Engineer &amp; Technical Lead" />
+  <meta name="twitter:description" content="Backend engineer and technical lead building distributed systems for high-concurrency transaction platforms." />
+  <meta name="twitter:image" content="https://henrylee94.github.io/portfolio-v2/assets/og-image.png" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <script>
+    (function () {
+      var theme = localStorage.getItem('theme') || 'dark';
+      document.documentElement.dataset.theme = theme;
+    }());
+  </script>
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════════════════
+       TOPBAR
+  ══════════════════════════════════════════════════════ -->
+  <header class="topbar" role="banner">
+    <div class="topbar-inner">
+
+      <!-- Brand / logo -->
+      <a href="#hero" class="topbar-logo" aria-label="Henry Lee — Back to top">&lt;H/&gt;</a>
+
+      <!-- Desktop nav -->
+      <nav class="topbar-nav" aria-label="Primary navigation">
+        <a href="work/index.html">Work</a>
+        <a href="#about">About</a>
+        <a href="lab.html">Lab</a>
+        <a href="assets/Henry-Lee-Resume.pdf">Résumé</a>
+      </nav>
+
+      <!-- Actions: theme, hamburger -->
+      <div class="topbar-actions">
+        <button
+          class="topbar-btn"
+          data-action="toggle-lang"
+          aria-label="View this page in Chinese"
+          title="中 / EN"
+        >中</button>
+
+        <button
+          class="topbar-btn"
+          data-action="toggle-theme"
+          aria-label="Switch to light mode"
+          title="Toggle theme"
+        >☀</button>
+
+        <button
+          class="topbar-hamburger"
+          data-action="toggle-menu"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <!-- Mobile nav drawer -->
+      <nav class="topbar-mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+        <a href="work/index.html">Work</a>
+        <a href="#about">About</a>
+        <a href="lab.html">Lab</a>
+        <a href="assets/Henry-Lee-Resume.pdf">Résumé</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <main>
+
+    <!-- ══════════════════════════════════════════════════════
+         HERO
+    ══════════════════════════════════════════════════════ -->
+    <section id="hero" class="section">
+      <div class="container hero-inner">
+        <div class="hero-grid">
+
+          <div class="hero-text">
+
+            <h1 class="hero-name"><span class="hero-line">Henry</span><br><span class="hero-line">Lee</span></h1>
+
+            <p class="hero-role">
+              Backend Engineer &amp; Technical Lead
+            </p>
+
+            <p class="hero-statement">
+              <span class="hero-statement-l1">I design and build distributed backend systems for high-concurrency transaction platforms</span>
+              <span class="hero-statement-l2">processing <em class="hero-amber">millions of operations</em> every day.</span>
+            </p>
+
+            <p class="hero-positioning">
+              Eight years in software, from legacy systems and production scaling to microservices, workflow orchestration, and technical leadership.
+            </p>
+
+            <div class="hero-stats hero-stats-detailed" role="status" aria-live="polite">
+              <div class="hero-stat-item">
+                <span class="hero-stat">400k+</span>
+                <span class="hero-stat-sub">daily active users</span>
+              </div>
+              <div class="hero-stat-item">
+                <span class="hero-stat">Millions/day</span>
+                <span class="hero-stat-sub">financial operations</span>
+              </div>
+              <div class="hero-stat-item">
+                <span class="hero-stat">100+</span>
+                <span class="hero-stat-sub">SDK releases</span>
+              </div>
+            </div>
+
+            <div class="hero-ctas">
+              <a href="work/index.html" class="btn btn-primary">
+                View selected work
+              </a>
+              <a href="assets/Henry-Lee-Resume.pdf" class="btn btn-ghost" download>
+                Download résumé
+              </a>
+            </div>
+
+          </div>
+
+          <div class="hero-visual">
+            <div class="case-diagram hero-diagram" aria-hidden="true">
+              <svg viewBox="0 0 480 420" preserveAspectRatio="xMidYMid meet">
+                <text class="dg-label" x="240" y="28" text-anchor="middle">request → workflow → execution → ledger</text>
+                <g class="dg-node"><rect x="55" y="54" width="140" height="48" rx="4"/><text x="125" y="83" text-anchor="middle">client request</text></g>
+                <g class="dg-node dg-node-amber"><rect x="45" y="158" width="160" height="56" rx="4"/><text x="125" y="191" text-anchor="middle">◆ workflow</text></g>
+                <g class="dg-node"><rect x="55" y="258" width="140" height="48" rx="4"/><text x="125" y="287" text-anchor="middle">service execution</text></g>
+                <g class="dg-node dg-node-ok"><rect x="55" y="352" width="140" height="48" rx="4"/><text x="125" y="381" text-anchor="middle">ledger ✓</text></g>
+                <g class="dg-node dg-node-sm"><rect x="315" y="260" width="120" height="44" rx="4"/><text x="375" y="287" text-anchor="middle">retry ⟲</text></g>
+                <line class="dg-wire" x1="125" y1="102" x2="125" y2="158"/>
+                <line class="dg-wire" x1="125" y1="214" x2="125" y2="258"/>
+                <line class="dg-wire" x1="125" y1="306" x2="125" y2="352"/>
+                <line class="dg-wire dg-wire-loop" x1="195" y1="282" x2="315" y2="282"/>
+                <path class="dg-wire dg-wire-loop" d="M 375 260 C 375 205 310 186 205 186" fill="none"/>
+                <g class="dg-flow">
+                  <circle class="dg-dot" r="4"><animateMotion dur="4.5s" repeatCount="indefinite" begin="0s" path="M 125 78 L 125 376"/></circle>
+                  <circle class="dg-dot" r="4"><animateMotion dur="4.5s" repeatCount="indefinite" begin="-1.5s" path="M 125 78 L 125 376"/></circle>
+                  <circle class="dg-dot" r="4"><animateMotion dur="4.5s" repeatCount="indefinite" begin="-3s" path="M 125 78 L 125 376"/></circle>
+                  <circle class="dg-dot dg-dot-2" r="4" opacity="0"><animateMotion dur="5s" repeatCount="indefinite" begin="-1s" path="M 195 282 L 375 282 L 375 260 C 375 205 310 186 205 186"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.85;1" dur="5s" repeatCount="indefinite" begin="-1s"/></circle>
+                </g>
+              </svg>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <p class="hero-scroll-cue" aria-hidden="true">⌄</p>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         FEATURED WORK — three cards, teaser copy only
+    ══════════════════════════════════════════════════════ -->
+    <section id="work" class="section">
+      <div class="container">
+        <p class="section-label" aria-hidden="true"><span class="section-num">01</span>featured work</p>
+        <h2 class="section-heading">Featured <em class="accent-serif">Work</em></h2>
+
+        <article class="case" data-case="1">
+          <a class="case-cardlink" href="work/backbone.html" aria-label="Explore the case: Transaction Backbone">
+            <p class="case-label">Case 01</p>
+            <h3 class="case-title">Transaction Backbone</h3>
+            <p class="case-hook">Rebuilt a legacy transaction flow into a durable workflow service with safe retries and self-service integration.</p>
+            <div class="hero-stats case-chips">
+              <span class="hero-stat">millions/day</span>
+              <span class="hero-stat">100+ SDK releases</span>
+              <span class="hero-stat">30–60 min → ~2 min onboarding</span>
+            </div>
+            <span class="case-link">Explore the case →</span>
+          </a>
+        </article>
+
+        <article class="case" data-case="2">
+          <a class="case-cardlink" href="work/scale.html" aria-label="Explore the case: Scaling the Platform">
+            <p class="case-label">Case 02</p>
+            <h3 class="case-title">Scaling the Platform</h3>
+            <p class="case-hook">Improved core platform mechanisms as daily active users grew from 50k to 400k+.</p>
+            <div class="hero-stats case-chips">
+              <span class="hero-stat">50k → 400k+ DAU</span>
+              <span class="hero-stat">zero-downtime migration</span>
+              <span class="hero-stat">Redis fan-out and routing</span>
+            </div>
+            <span class="case-link">Explore the case →</span>
+          </a>
+        </article>
+
+        <article class="case" data-case="3">
+          <a class="case-cardlink" href="work/ingestion.html" aria-label="Explore the case: Data Ingestion Pipeline">
+            <p class="case-label">Case 03</p>
+            <h3 class="case-title">Data Ingestion Pipeline</h3>
+            <p class="case-hook">Unified 10M+ daily records from 10+ sources into a reconciled queryable layer.</p>
+            <div class="hero-stats case-chips">
+              <span class="hero-stat">10M+ records/day</span>
+              <span class="hero-stat">10+ sources</span>
+              <span class="hero-stat">streaming + durable workflows</span>
+            </div>
+            <span class="case-link">Explore the case →</span>
+          </a>
+        </article>
+
+        <div class="more-work">
+          <p class="more-work-all"><a href="work/index.html">All case studies →</a></p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         ABOUT PREVIEW
+    ══════════════════════════════════════════════════════ -->
+    <section id="about" class="section section-wash">
+      <div class="container">
+        <p class="section-label" aria-hidden="true"><span class="section-num">02</span>about</p>
+        <h2 class="section-heading">About <em class="accent-serif">me</em></h2>
+        <div class="about-body">
+          <p>I started in frontend and mobile development, then moved into backend systems, distributed workflows, platform engineering, and technical leadership. Today I lead a four-engineer core backend team across six module domains while staying hands-on with architecture and production systems.</p>
+          <p>Based in Malaysia (UTC+8). Comfortable collaborating across teams through clear documentation and async communication.</p>
+        </div>
+        <div class="about-lines">
+          <p class="about-line"><span class="about-line-label">background</span><span><a href="work/index.html#experience">View my background →</a></span></p>
+          <p class="about-line"><span class="about-line-label">core stack</span><span>TypeScript · NestJS · gRPC · MongoDB · Redis · Temporal · Pulsar — <a href="work/index.html#skills">full tiers →</a></span></p>
+        </div>
+        <div class="tech-marquee tech-marquee-quiet" aria-label="Technology stack">
+          <div class="tech-marquee-track">
+            <span class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="" loading="lazy" onerror="this.style.display='none'"><span>TypeScript</span></span>
+            <span class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg" alt="" loading="lazy" onerror="this.style.display='none'"><span>NestJS</span></span>
+            <span class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="" loading="lazy" onerror="this.style.display='none'"><span>Node.js</span></span>
+            <span class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/grpc/grpc-original.svg" alt="" loading="lazy" onerror="this.style.display='none'"><span>gRPC</span></span>
+            <span class="tech-item tech-item-badge"><span>Temporal</span></span>
+            <span class="tech-item tech-item-badge"><span>Apache Pulsar</span></span>
+            <span class="tech-item tech-item-badge"><span>Apache Flink</span></span>
+            <span class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" alt="" loading="lazy" onerror="this.style.display='none'"><span>Redis</span></span>
+            <span class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" alt="" loading="lazy" onerror="this.style.display='none'"><span>MongoDB</span></span>
+            <span class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="" loading="lazy" onerror="this.style.display='none'"><span>PostgreSQL</span></span>
+            <span class="tech-item tech-item-badge"><span>ClickHouse</span></span>
+            <span class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="" loading="lazy" onerror="this.style.display='none'"><span>Java</span></span>
+            <span class="tech-item"><img class="tech-icon-invert" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" alt="" loading="lazy" onerror="this.style.display='none'"><span>Rust</span></span>
+            <span class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="" loading="lazy" onerror="this.style.display='none'"><span>Docker</span></span>
+            <span class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" alt="" loading="lazy" onerror="this.style.display='none'"><span>GitHub Actions</span></span>
+            <span class="tech-item tech-item-badge"><span>LangChain</span></span>
+            <span class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/grafana/grafana-original.svg" alt="" loading="lazy" onerror="this.style.display='none'"><span>Grafana</span></span>
+          </div>
+          <div class="tech-marquee-track" aria-hidden="true">
+            <span class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="" loading="lazy" onerror="this.style.display='none'"><span>TypeScript</span></span>
+            <span class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg" alt="" loading="lazy" onerror="this.style.display='none'"><span>NestJS</span></span>
+            <span class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="" loading="lazy" onerror="this.style.display='none'"><span>Node.js</span></span>
+            <span class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/grpc/grpc-original.svg" alt="" loading="lazy" onerror="this.style.display='none'"><span>gRPC</span></span>
+            <span class="tech-item tech-item-badge"><span>Temporal</span></span>
+            <span class="tech-item tech-item-badge"><span>Apache Pulsar</span></span>
+            <span class="tech-item tech-item-badge"><span>Apache Flink</span></span>
+            <span class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" alt="" loading="lazy" onerror="this.style.display='none'"><span>Redis</span></span>
+            <span class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" alt="" loading="lazy" onerror="this.style.display='none'"><span>MongoDB</span></span>
+            <span class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="" loading="lazy" onerror="this.style.display='none'"><span>PostgreSQL</span></span>
+            <span class="tech-item tech-item-badge"><span>ClickHouse</span></span>
+            <span class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="" loading="lazy" onerror="this.style.display='none'"><span>Java</span></span>
+            <span class="tech-item"><img class="tech-icon-invert" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" alt="" loading="lazy" onerror="this.style.display='none'"><span>Rust</span></span>
+            <span class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="" loading="lazy" onerror="this.style.display='none'"><span>Docker</span></span>
+            <span class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" alt="" loading="lazy" onerror="this.style.display='none'"><span>GitHub Actions</span></span>
+            <span class="tech-item tech-item-badge"><span>LangChain</span></span>
+            <span class="tech-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/grafana/grafana-original.svg" alt="" loading="lazy" onerror="this.style.display='none'"><span>Grafana</span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         HOW I WORK — four principles, 2×2
+    ══════════════════════════════════════════════════════ -->
+    <section id="how" class="section">
+      <div class="container">
+        <p class="section-label" aria-hidden="true"><span class="section-num">03</span>how i work</p>
+        <h2 class="section-heading">How I <em class="accent-serif">Work</em></h2>
+
+        <div class="principles-four">
+          <article class="principle-card">
+            <h3>Design for the next change</h3>
+            <p>I prefer systems that make the next requirement cheaper, not just the current delivery possible.</p>
+          </article>
+          <article class="principle-card">
+            <h3>Decide with evidence</h3>
+            <p>Important technical decisions should be backed by measurements, prototypes, or production data.</p>
+          </article>
+          <article class="principle-card">
+            <h3>Build for recovery</h3>
+            <p>Critical changes should include failure handling, rollback paths, and operational visibility.</p>
+          </article>
+          <article class="principle-card">
+            <h3>Write context down</h3>
+            <p>Decisions and trade-offs should be accessible to the team, not stored only in someone's head.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         CONTACT
+    ══════════════════════════════════════════════════════ -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-inner">
+
+          <p class="section-label" aria-hidden="true"><span class="section-num">04</span>contact</p>
+          <h2 class="section-heading">Get in <em class="accent-serif">touch</em></h2>
+
+          <p class="section-intro">Based in Malaysia and open to conversations with teams building backend platforms, distributed systems, and developer tooling.</p>
+
+          <p class="contact-tagline">
+            Always happy to connect with engineers building in this space.
+          </p>
+
+          <div class="contact-links">
+            <a href="mailto:henrylee_xhfc@hotmail.com" class="btn btn-primary" aria-label="Send email to henrylee_xhfc@hotmail.com">
+              Email ↗
+            </a>
+
+            <a href="https://www.linkedin.com/in/henry-lee-985300158" target="_blank" rel="noopener" class="btn btn-ghost" aria-label="LinkedIn profile">
+              LinkedIn ↗
+            </a>
+
+            <a href="https://github.com/henrylee94" target="_blank" rel="noopener" class="btn btn-ghost" aria-label="GitHub profile">
+              GitHub ↗
+            </a>
+
+            <a href="assets/Henry-Lee-Resume.pdf" class="btn btn-ghost" download>
+              Résumé (PDF)
+            </a>
+          </div>
+
+          <p class="contact-location">Alor Setar, Malaysia · UTC+8</p>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══════════════════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════════════════ -->
+  <footer role="contentinfo">
+    <div class="container">
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="work/index.html">Work</a>
+        <a href="lab.html">Lab</a>
+        <a href="ai.html">AI</a>
+        <a href="notes.html">Notes</a>
+        <a href="hermes.html">Hermes</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <p class="footer-copy">
+        © 2026 Henry Lee
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/i18n-zh.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/animations.js" defer></script>
+
+<script data-goatcounter="https://henry.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

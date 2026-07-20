@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://henrylee94.github.io/portfolio-v2/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://henrylee94.github.io/portfolio-v2/ai.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://henrylee94.github.io/portfolio-v2/hermes.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://henrylee94.github.io/portfolio-v2/lab.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://henrylee94.github.io/portfolio-v2/notes.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://henrylee94.github.io/portfolio-v2/work/ai-delivery.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://henrylee94.github.io/portfolio-v2/work/backbone.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://henrylee94.github.io/portfolio-v2/work/crypto.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://henrylee94.github.io/portfolio-v2/work/index.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://henrylee94.github.io/portfolio-v2/work/ingestion.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://henrylee94.github.io/portfolio-v2/work/pipeline.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://henrylee94.github.io/portfolio-v2/work/reporting.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://henrylee94.github.io/portfolio-v2/work/scale.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://henrylee94.github.io/portfolio-v2/work/support.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+</urlset>

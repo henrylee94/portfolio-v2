@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Selected Work — Henry Lee</title>
+  <meta name="description" content="Eight case studies covering transaction workflows, platform scaling, data ingestion, support systems, reporting, payments, and delivery tooling." />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Selected Work — Henry Lee" />
+  <meta property="og:description" content="Eight case studies covering transaction workflows, platform scaling, data ingestion, support systems, reporting, payments, and delivery tooling." />
+  <meta property="og:url" content="https://henrylee94.github.io/portfolio-v2/work/index.html" />
+  <meta property="og:image" content="https://henrylee94.github.io/portfolio-v2/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Selected Work — Henry Lee" />
+  <meta name="twitter:description" content="Eight case studies covering transaction workflows, platform scaling, data ingestion, support systems, reporting, payments, and delivery tooling." />
+  <meta name="twitter:image" content="https://henrylee94.github.io/portfolio-v2/assets/og-image.png" />
+
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <link rel="stylesheet" href="../css/styles.css" />
+
+  <script>
+    (function () {
+      var theme = localStorage.getItem('theme') || 'dark';
+      document.documentElement.dataset.theme = theme;
+    }());
+  </script>
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════════════════
+       TOPBAR
+  ══════════════════════════════════════════════════════ -->
+  <header class="topbar" role="banner">
+    <div class="topbar-inner">
+
+      <a href="../index.html" class="topbar-logo" aria-label="Henry Lee — Home">&lt;H/&gt;</a>
+
+      <nav class="topbar-nav" aria-label="Primary navigation">
+        <a href="index.html" aria-current="page">Work</a>
+        <a href="../index.html#about">About</a>
+        <a href="../lab.html">Lab</a>
+        <a href="../assets/Henry-Lee-Resume.pdf">Résumé</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button
+          class="topbar-btn"
+          data-action="toggle-lang"
+          aria-label="View this page in Chinese"
+          title="中 / EN"
+        >中</button>
+
+        <button
+          class="topbar-btn"
+          data-action="toggle-theme"
+          aria-label="Switch to light mode"
+          title="Toggle theme"
+        >☀</button>
+
+        <button
+          class="topbar-hamburger"
+          data-action="toggle-menu"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <nav class="topbar-mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+        <a href="index.html" aria-current="page">Work</a>
+        <a href="../index.html#about">About</a>
+        <a href="../lab.html">Lab</a>
+        <a href="../assets/Henry-Lee-Resume.pdf">Résumé</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <main>
+
+    <!-- ══════════════════════════════════════════════════════
+         SELECTED WORK
+    ══════════════════════════════════════════════════════ -->
+    <section id="work" class="section">
+      <div class="container">
+        <p class="section-label" aria-hidden="true"><span class="section-num">01</span>selected work</p>
+        <h2 class="section-heading">Selected <em class="accent-serif">Work</em></h2>
+        <p class="section-intro">Eight case studies covering transaction workflows, platform scaling, data ingestion, support systems, reporting, payments, and delivery tooling. The three most important come first.</p>
+
+        <article class="case" data-case="1">
+          <a class="case-cardlink" href="backbone.html" aria-label="Explore the case: Transaction Backbone">
+            <p class="case-label">Case 01 · featured</p>
+            <h3 class="case-title">Transaction Backbone</h3>
+            <p class="case-hook">Rebuilt a legacy transaction flow into a durable workflow service with safe retries and self-service integration.</p>
+            <div class="hero-stats case-chips">
+              <span class="hero-stat">millions/day</span>
+              <span class="hero-stat">100+ SDK releases</span>
+              <span class="hero-stat">30–60 min → ~2 min onboarding</span>
+              <span class="hero-stat">200+ types · one base workflow</span>
+            </div>
+            <p class="case-summary">Every financial transaction passes one audited approval workflow — millions a day. I rebuilt it on gRPC + Temporal with idempotency by construction, so a retry can only return the record it already made, and turned integration into a published SDK: adding a new request type is a two-minute self-service form.</p>
+            <span class="case-link">Explore the case →</span>
+          </a>
+        </article>
+
+        <article class="case" data-case="2">
+          <a class="case-cardlink" href="scale.html" aria-label="Explore the case: Scaling the Platform">
+            <p class="case-label">Case 02 · featured</p>
+            <h3 class="case-title">Scaling the Platform</h3>
+            <p class="case-hook">Improved core platform mechanisms as daily active users grew from 50k to 400k+.</p>
+            <div class="hero-stats case-chips">
+              <span class="hero-stat">50k → 400k+ DAU</span>
+              <span class="hero-stat">zero-downtime migration</span>
+              <span class="hero-stat">Redis fan-out and routing</span>
+            </div>
+            <p class="case-summary">As the platform grew, ID generation, notification fan-out and blocking scans each hit the old architecture's limits. I measured where the time actually went, then replaced each mechanism in production — no downtime, users online, every step revertible.</p>
+            <span class="case-link">Explore the case →</span>
+          </a>
+        </article>
+
+        <article class="case" data-case="3">
+          <a class="case-cardlink" href="ingestion.html" aria-label="Explore the case: Data Ingestion Pipeline">
+            <p class="case-label">Case 03 · featured</p>
+            <h3 class="case-title">Data Ingestion Pipeline</h3>
+            <p class="case-hook">Unified 10M+ daily records from 10+ sources into a reconciled queryable layer.</p>
+            <div class="hero-stats case-chips">
+              <span class="hero-stat">10M+ records/day</span>
+              <span class="hero-stat">10+ sources</span>
+              <span class="hero-stat">streaming + durable workflows</span>
+            </div>
+            <p class="case-summary">Every balance change a user sees, pulled from 10+ heterogeneous systems — most of which my team didn't own — aligned record by record into one reconciled, queryable layer that downstream analytics builds on.</p>
+            <span class="case-link">Explore the case →</span>
+          </a>
+        </article>
+
+        <!-- ── Remaining cases ─────────────────────────────── -->
+        <div class="case-minis">
+          <article class="case-mini" data-case="4">
+            <h3 class="case-mini-title"><a href="support.html">Case 04 — Support System</a></h3>
+            <p class="case-mini-hook"><strong>Problem:</strong> the platform needed a real-time support channel and had none. <strong>My part:</strong> built it from zero on a stack new to the company — AI-assisted handling with human takeover. <strong>Outcome:</strong> grew it to a team and handed it off; they run it independently.</p>
+            <a class="case-link" href="support.html">Explore the case →</a>
+          </article>
+          <article class="case-mini" data-case="5">
+            <h3 class="case-mini-title"><a href="reporting.html">Case 05 — Reporting Engine</a></h3>
+            <p class="case-mini-hook"><strong>Problem:</strong> the business needed analytics and compliance reporting before a dedicated BI team existed. <strong>My part:</strong> built and ran the reporting engine for six years — multi-view analytics over million-row datasets. <strong>Outcome:</strong> 140+ reporting changes, regulatory filings delivered on time.</p>
+            <a class="case-link" href="reporting.html">Explore the case →</a>
+          </article>
+          <article class="case-mini" data-case="6">
+            <h3 class="case-mini-title"><a href="ai-delivery.html">Case 06 — AI Delivery Pipeline</a></h3>
+            <p class="case-mini-hook"><strong>Problem:</strong> a small team, a growing backlog, and AI tools that produce plausible-but-wrong output when unmanaged. <strong>My part:</strong> a staged delivery pipeline where AI drafts and humans gate every merge. <strong>Outcome:</strong> 16 features shipped through it; first drafts in hours instead of days.</p>
+            <a class="case-link" href="ai-delivery.html">Explore the case →</a>
+          </article>
+          <article class="case-mini" data-case="7">
+            <h3 class="case-mini-title"><a href="crypto.html">Case 07 — Multi-Currency &amp; Crypto Integration</a></h3>
+            <p class="case-mini-hook"><strong>Problem:</strong> the platform needed crypto payment paths where a precision slip is real loss. <strong>My part:</strong> deposits, withdrawals and transfers threaded through every transaction boundary, with provider integration and reconciliation. <strong>Outcome:</strong> two years in production across three wallet protocols.</p>
+            <a class="case-link" href="crypto.html">Explore the case →</a>
+          </article>
+          <article class="case-mini" data-case="8">
+            <h3 class="case-mini-title"><a href="pipeline.html">Case 08 — Cross-Stack Rewards Pipeline</a></h3>
+            <p class="case-mini-hook"><strong>Problem:</strong> a rewards path across four services in three languages, where a double-pay is real loss. <strong>My part:</strong> designed the exactly-once layer — an atomic claims ledger plus a human-readable idempotency key. <strong>Outcome:</strong> correct under workflow replays and message redeliveries, with zero changes to legacy services.</p>
+            <a class="case-link" href="pipeline.html">Explore the case →</a>
+          </article>
+        </div>
+
+        <!-- ── Platform overview (simplified map) ──────────── -->
+        <div class="river-block">
+          <h3 class="more-work-heading">Platform overview</h3>
+          <p class="section-intro">How the case studies connect — a transaction record flows through these systems end to end.</p>
+          <div class="case-diagram river-diagram" aria-hidden="true">
+            <svg viewBox="0 0 960 300" preserveAspectRatio="xMidYMid meet">
+              <!-- row 1 -->
+              <g class="dg-node"><rect x="12" y="48" width="118" height="52" rx="4"/><text x="71" y="80" text-anchor="middle">transaction</text></g>
+              <g class="dg-node dg-node-accent"><rect x="166" y="48" width="168" height="52" rx="4"/><text x="250" y="70" text-anchor="middle">audited workflow</text><text class="dg-label" x="250" y="88" text-anchor="middle">millions/day</text></g>
+              <g class="dg-node"><rect x="366" y="48" width="208" height="52" rx="4"/><text x="470" y="70" text-anchor="middle">ledger ingestion</text><text class="dg-label" x="470" y="88" text-anchor="middle">10M+/day · dual-stream join</text></g>
+              <g class="dg-node"><rect x="606" y="48" width="170" height="52" rx="4"/><text x="691" y="80" text-anchor="middle">reconciliation probes</text></g>
+              <g class="dg-node"><rect x="800" y="48" width="128" height="52" rx="4"/><text x="864" y="70" text-anchor="middle">analytics sync</text><text class="dg-label" x="864" y="88" text-anchor="middle">change data capture</text></g>
+              <line class="dg-wire" x1="130" y1="74" x2="166" y2="74"/>
+              <line class="dg-wire" x1="334" y1="74" x2="366" y2="74"/>
+              <line class="dg-wire" x1="574" y1="74" x2="606" y2="74"/>
+              <line class="dg-wire" x1="776" y1="74" x2="800" y2="74"/>
+              <path class="dg-wire" d="M 928 74 C 954 74 954 222 928 222" fill="none"/>
+              <!-- row 2 (flows right to left) -->
+              <g class="dg-node"><rect x="754" y="196" width="174" height="52" rx="4"/><text x="841" y="218" text-anchor="middle">reports &amp; filings</text><text class="dg-label" x="841" y="236" text-anchor="middle">1M rows/file</text></g>
+              <g class="dg-node"><rect x="520" y="196" width="180" height="52" rx="4"/><text x="610" y="218" text-anchor="middle">event bus</text><text class="dg-label" x="610" y="236" text-anchor="middle">13 schemas · 3 SDKs</text></g>
+              <g class="dg-node"><rect x="296" y="196" width="170" height="52" rx="4"/><text x="381" y="218" text-anchor="middle">growth pipeline</text><text class="dg-label" x="381" y="236" text-anchor="middle">exactly-once</text></g>
+              <g class="dg-node dg-node-amber"><rect x="96" y="196" width="130" height="52" rx="4"/><text x="161" y="226" text-anchor="middle">risk alerts</text></g>
+              <line class="dg-wire" x1="700" y1="222" x2="754" y2="222"/>
+              <line class="dg-wire" x1="466" y1="222" x2="520" y2="222"/>
+              <line class="dg-wire" x1="226" y1="222" x2="296" y2="222"/>
+              <g class="dg-flow">
+                <circle class="dg-dot" r="4"><animateMotion dur="16s" repeatCount="indefinite" begin="0s" path="M 71 74 L 928 74 C 954 74 954 222 928 222 L 161 222"/></circle>
+                <circle class="dg-dot" r="4"><animateMotion dur="16s" repeatCount="indefinite" begin="-4s" path="M 71 74 L 928 74 C 954 74 954 222 928 222 L 161 222"/></circle>
+                <circle class="dg-dot" r="4"><animateMotion dur="16s" repeatCount="indefinite" begin="-8s" path="M 71 74 L 928 74 C 954 74 954 222 928 222 L 161 222"/></circle>
+                <circle class="dg-dot" r="4"><animateMotion dur="16s" repeatCount="indefinite" begin="-12s" path="M 71 74 L 928 74 C 954 74 954 222 928 222 L 161 222"/></circle>
+              </g>
+            </svg>
+          </div>
+          <p class="thesis-block">Some of these systems I built, some I run, some my team owns — the point is that they have to add up end to end.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         ROADS NOT TAKEN — the architectures that lost
+    ══════════════════════════════════════════════════════ -->
+    <section id="roads" class="section">
+      <div class="container">
+        <p class="section-label" aria-hidden="true"><span class="section-num">02</span>roads not taken</p>
+        <h2 class="section-heading">Roads not <em class="accent-serif">taken</em></h2>
+        <p class="section-intro">Every architecture I run replaced one I personally operated. Here's what lost, and why.</p>
+        <div class="roads-list">
+          <details class="road">
+            <summary>Cron and scan, versus durable workflows</summary>
+            <div class="road-body"><p>The old platform ran 22+ cron jobs, one of them re-scanning for stuck approvals every single minute. I maintained that for six years — so when durable workflows arrived, I didn't need a blog post to explain why retries belong in the engine, not in a scanner. What would change my mind: a workload where every task is truly fire-and-forget.</p></div>
+          </details>
+          <details class="road">
+            <summary>Tune the database harder, versus add a cache</summary>
+            <div class="road-body"><p>Redis was not the first answer — months of index work, aggregation rewrites and dead-index deletion came first. The cache earned its place only after the database was already honest. What would change my mind: nothing; the order itself is the principle.</p></div>
+          </details>
+          <details class="road">
+            <summary>The benchmark that lost, then won</summary>
+            <div class="road-body"><p>An analytics engine failed our JSON-path queries — 3 to 15 times slower. Instead of accepting the verdict, we flattened the schema and removed the weakness, and the verdict changed. Benchmarks are inputs to architecture, not judges of it.</p></div>
+          </details>
+          <details class="road">
+            <summary>Local models, versus a tiered router</summary>
+            <div class="road-body"><p>At home I wanted local models for everything — free, private, mine. CPU-only inference lost to multi-round tool calling by an order of magnitude, so a tiered router took its place. Losing cleanly beats winning on paper.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════
+         WHERE THIS HAPPENED — experience + skill tiers
+    ══════════════════════════════════════════════════════ -->
+    <section id="experience" class="section section-band">
+      <div class="container">
+        <p class="section-label" aria-hidden="true"><span class="section-num">03</span>where this happened</p>
+        <h2 class="section-heading">Where this <em class="accent-serif">happened</em></h2>
+        <div class="xp-list">
+          <article class="xp-item">
+            <div class="xp-meta">Dec 2019 – present · Malaysia</div>
+            <div>
+              <h3 class="xp-title">Backend Engineer &amp; Technical Lead</h3>
+              <div class="xp-company">A high-concurrency transaction platform</div>
+              <div class="xp-ladder">Lead Software Engineer Dec 2025– · Senior Software Engineer 2024–2025 · Software Engineer 2019–2024</div>
+              <p class="xp-summary">A five-person team owning six module domains across two generations of stack — legacy monolith and modern microservices — plus third-party service integrations. Architecture gatekeeper for cross-team requirements. I grow engineers through ownership — three juniors now run an entire production platform themselves. Weekly releases, CI/CD discipline, mentoring as the core of the job.</p>
+              <p class="xp-summary">2,000+ merged pull requests, from full-stack on the legacy platform to pioneering the new stack. Highlights beyond the case studies: hardened withdrawal flows, peer-to-peer order matching (50+ pull requests in two months), session security, and third-party WebSocket integrations with heartbeat keep-alives. The SDK-per-domain pattern I pioneered for the workflow platform has since become the platform standard — a shared SDK layer of 14 packages, consumed by 8 services, built by the platform team on that model.</p>
+              <ul class="xp-tags" aria-label="Technologies">
+                <li>NestJS</li><li>Temporal</li><li>MongoDB</li><li>Redis</li><li>Flink</li><li>Rust</li><li>Node</li><li>WebSocket</li><li>Distributed Systems</li><li>CI/CD</li>
+              </ul>
+            </div>
+          </article>
+          <article class="xp-item">
+            <div class="xp-meta">2018 – 2019 · Malaysia</div>
+            <div>
+              <h3 class="xp-title">Mobile Engineer</h3>
+              <div class="xp-company">Hitachi Ebworx</div>
+              <p class="xp-summary">Insurance point-of-sale hybrid app; automated the daily QA deployment.</p>
+              <ul class="xp-tags" aria-label="Technologies">
+                <li>Cordova</li><li>Hybrid apps</li>
+              </ul>
+            </div>
+          </article>
+        </div><!-- /xp-list -->
+
+        <div class="tiers" id="skills">
+          <div class="tier"><h3>Core (ships daily)</h3><p class="tier-list">TypeScript · NestJS · gRPC / proto-first contracts · MongoDB (aggregation, indexing, Atlas Search) · Redis (data-structure design, cluster) · Temporal · Apache Pulsar · Jest + Testcontainers (real databases, not mocks)</p></div>
+          <div class="tier"><h3>Working</h3><p class="tier-list">Java (Flink streaming jobs) · Rust (one full service — Temporal SDK, tonic/prost — pre-production) · Apache Flink (DataStream + SQL, managed) · ClickHouse · Hologres · PostgreSQL · HashiCorp Vault · OpenTelemetry · Grafana · Alibaba Cloud SLS (log forensics) · LangChain / LLM app development</p></div>
+          <div class="tier"><h3>Familiar</h3><p class="tier-list">Kafka · Node/Express legacy patterns · Socket.io / self-hosted messaging backbones · AngularJS-era stack · Docker · GitHub Actions · Alibaba Cloud (application level)</p></div>
+          <div class="tier"><h3>Home lab</h3><p class="tier-list">Python (pandas · FastAPI · Streamlit) · Telegram &amp; WhatsApp bots · Tailscale · WSL2 · Ollama (local LLMs) · vector memory &amp; embeddings · Zeabur</p></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══════════════════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════════════════ -->
+  <footer role="contentinfo">
+    <div class="container">
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html">Work</a>
+        <a href="../lab.html">Lab</a>
+        <a href="../ai.html">AI</a>
+        <a href="../notes.html">Notes</a>
+        <a href="../hermes.html">Hermes</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+      <p class="footer-copy">
+        © 2026 Henry Lee
+      </p>
+    </div>
+  </footer>
+
+  <script src="../js/i18n-zh.js" defer></script>
+  <script src="../js/i18n.js" defer></script>
+  <script src="../js/main.js" defer></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="../js/animations.js" defer></script>
+
+<script data-goatcounter="https://henry.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
